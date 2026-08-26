@@ -1,0 +1,14 @@
+[project]
+name = "medical-document-automation"
+version = "0.1.0"
+description = "OCR-based medical document processing and file automation built with Python."
+requires-python = ">=3.11"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=9.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
