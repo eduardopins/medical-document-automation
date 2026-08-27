@@ -6,3 +6,4 @@ OCR-based document processing and file automation built with Python.
 
 - Python 3.11 or later
 - Tesseract OCR installed and available in the system PATH
+- Poppler installed and available in the system PATH
