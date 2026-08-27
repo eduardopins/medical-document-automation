@@ -21,6 +21,11 @@ def test_extract_text_from_image_strips_output(monkeypatch, tmp_path):
     )
 
     monkeypatch.setattr(
+    "medical_document_automation.ocr.preprocess_image",
+    lambda image: image,
+    )
+
+    monkeypatch.setattr(
         "medical_document_automation.ocr.pytesseract.image_to_string",
         lambda image, lang: "  Patient: John Doe  \n",
     )
@@ -28,6 +33,7 @@ def test_extract_text_from_image_strips_output(monkeypatch, tmp_path):
     result = extract_text_from_image(str(image_path))
 
     assert result == "Patient: John Doe"
+    
 
 
 def test_convert_pdf_to_images(monkeypatch):
@@ -41,6 +47,7 @@ def test_convert_pdf_to_images(monkeypatch):
     result = convert_pdf_to_images("document.pdf")
 
     assert result == fake_pages
+    
 
 def test_extract_text_from_pdf(monkeypatch):
     fake_pages = ["page-1", "page-2"]
@@ -48,6 +55,11 @@ def test_extract_text_from_pdf(monkeypatch):
     monkeypatch.setattr(
         "medical_document_automation.ocr.convert_pdf_to_images",
         lambda path: fake_pages,
+    )
+
+    monkeypatch.setattr(
+    "medical_document_automation.ocr.preprocess_image",
+    lambda page: page,
     )
 
     monkeypatch.setattr(

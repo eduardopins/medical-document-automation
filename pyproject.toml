@@ -1,6 +1,6 @@
 [project]
 name = "medical-document-automation"
-version = "0.3.0"
+version = "0.4.0"
 description = "OCR-based medical document processing and file automation built with Python."
 requires-python = ">=3.11"
 
