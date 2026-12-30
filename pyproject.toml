@@ -1,6 +1,6 @@
 [project]
 name = "medical-document-automation"
-version = "0.5.0"
+version = "0.6.0"
 description = "OCR-based medical document processing and file automation built with Python."
 requires-python = ">=3.11"
 
@@ -9,6 +9,9 @@ dependencies = [
     "pytesseract",
     "pdf2image",
 ]
+
+[project.scripts]
+fa-renamer = "medical_document_automation.renamer:main"
 
 [project.optional-dependencies]
 dev = [

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Scanned files named scan_0001.pdf become PACIENTE_EXEMPLO_DA_SILVA_FA_01_01_26.pdf; an unreadable scan goes to the review folder">
+  <rect width="920" height="300" rx="14" fill="#f6f8fa"/>
+  <text x="40" y="48" font-size="15" font-weight="700" fill="#57606a">Scanner output</text>
+  <g font-family="Consolas, Menlo, monospace" font-size="15" fill="#24292f">
+    <rect x="40" y="66" width="260" height="44" rx="8" fill="#fff" stroke="#d0d7de"/><text x="58" y="94">scan_0001.pdf</text>
+    <rect x="40" y="122" width="260" height="44" rx="8" fill="#fff" stroke="#d0d7de"/><text x="58" y="150">scan_0002.pdf</text>
+    <rect x="40" y="178" width="260" height="44" rx="8" fill="#fff" stroke="#d0d7de"/><text x="58" y="206">scan_0003.pdf</text>
+  </g>
+  <g fill="#0969da">
+    <rect x="330" y="122" width="150" height="44" rx="22"/>
+    <text x="405" y="150" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">fa-renamer</text>
+    <path d="M300 144h24M480 144h22" stroke="#0969da" stroke-width="2.5"/>
+    <path d="M502 88 L516 88 M502 144 L516 144 M502 200 L516 200 M502 88 V200" stroke="#0969da" stroke-width="2.5" fill="none"/>
+  </g>
+  <text x="530" y="48" font-size="15" font-weight="700" fill="#57606a">Renamed by patient and date</text>
+  <g font-family="Consolas, Menlo, monospace" font-size="13">
+    <rect x="530" y="66" width="360" height="44" rx="8" fill="#dafbe1" stroke="#4ac26b"/><text x="546" y="93" fill="#116329">PACIENTE_EXEMPLO_DA_SILVA_FA_01_01_26.pdf</text>
+    <rect x="530" y="122" width="360" height="44" rx="8" fill="#dafbe1" stroke="#4ac26b"/><text x="546" y="149" fill="#116329">MARIA_EXEMPLO_DE_SOUZA_FA_15_03_26.pdf</text>
+    <rect x="530" y="178" width="360" height="44" rx="8" fill="#fff8c5" stroke="#d4a72c"/><text x="546" y="205" fill="#7d4e00">REVISAR_MANUALMENTE/scan_0003.pdf</text>
+  </g>
+  <text x="530" y="252" font-size="13.5" fill="#57606a">Unreadable scans are set aside, never guessed.</text>
+  <text x="40" y="276" font-size="12.5" fill="#8c959f">Fictitious sample forms.</text>
+</svg>
