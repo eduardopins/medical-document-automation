@@ -1,6 +1,6 @@
 # Medical Document Automation
 
-> 🇧🇷 Automação em Python para documentos de saúde escaneados. O `fa-renamer` lê folhas de atendimento e renomeia cada PDF com o nome do paciente e a data, e manda para revisão manual o que não consegue ler com segurança. A biblioteca também extrai campos estruturados de laudos. Tem 29 testes automatizados.
+> **Em português:** Automação em Python para documentos de saúde escaneados. O `fa-renamer` lê folhas de atendimento e renomeia cada PDF com o nome do paciente e a data, e manda para revisão manual o que não consegue ler com segurança. A biblioteca também extrai campos estruturados de laudos. Tem 29 testes automatizados.
 
 Python tools for scanned healthcare documents, built from a real billing workflow.
 
